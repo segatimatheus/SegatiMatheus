@@ -1,11 +1,8 @@
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/SegatiMatheus/SegatiMatheus/main/name.svg" alt="Matheus Segati" />
-</h1>
-
 <p align="center">
-  <b>Desenvolvedor Full Stack · Goiânia, GO</b><br/>
-  Construo software que vai pra produção — e fica lá.
+  <img src="https://raw.githubusercontent.com/SegatiMatheus/SegatiMatheus/main/name.svg?v=2" alt="Matheus Segati — Desenvolvedor Full Stack" width="820" />
 </p>
+
+<p align="center"><i>Construo software que vai pra produção — e fica lá.</i></p>
 
 <p align="center">
   <a href="https://segatiweb.com.br/"><img src="https://img.shields.io/badge/Site-segatiweb.com.br-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
